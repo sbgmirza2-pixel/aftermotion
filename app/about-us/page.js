@@ -56,11 +56,7 @@ export default function AboutUsPage() {
                   features on their Android devices.
                 </p>
 
-                {/* Sharp Left-Accent Notice */}
-                <p className="bg-[#F8FAFC] text-[#042419] font-medium p-4 border-l-4 border-[#057A55] border-y border-r border-gray-200 rounded-none">
-                  After Motion Z is a third-party information website and is not
-                  the official developer of the application.
-                </p>
+               
               </div>
             </div>
           </div>
