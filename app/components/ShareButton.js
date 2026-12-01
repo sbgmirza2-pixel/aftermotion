@@ -115,6 +115,54 @@ export default function ShareButton({
       ),
     },
     {
+      id: "telegram",
+      name: "Telegram",
+      hoverStyle: "hover:bg-[#26A5E4] hover:text-white hover:border-[#26A5E4]",
+      onClick: () =>
+        openPopup(
+          `https://t.me/share/url?url=${encodeURIComponent(
+            getShareUrl()
+          )}&text=${encodeURIComponent(title)}`
+        ),
+      icon: (
+        <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M22.05 2.36a1.15 1.15 0 0 0-1.2-.19L2.24 9.75a1.15 1.15 0 0 0 .06 2.17l4.64 1.56 1.79 5.65a1.15 1.15 0 0 0 1.98.42l2.68-2.97 4.79 3.53a1.15 1.15 0 0 0 1.8-.68l2.8-15.4a1.15 1.15 0 0 0-.72-1.41ZM9.42 13.79l8.78-7.79-6.98 9.24-.27 3.03-1.53-4.48Z" />
+        </svg>
+      ),
+    },
+    {
+      id: "linkedin",
+      name: "LinkedIn",
+      hoverStyle: "hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2]",
+      onClick: () =>
+        openPopup(
+          `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(
+            getShareUrl()
+          )}`
+        ),
+      icon: (
+        <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M6.94 8.5H3.56V19.5h3.38V8.5ZM5.25 3.5a1.97 1.97 0 1 0 0 3.94 1.97 1.97 0 0 0 0-3.94ZM20.44 12.82c0-2.76-1.47-4.05-3.44-4.05-1.58 0-2.29.87-2.69 1.48V8.5h-3.38c.04.96 0 11 0 11h3.38v-6.14c0-.33.02-.66.12-.89.27-.66.88-1.35 1.9-1.35 1.34 0 1.87 1.02 1.87 2.52V19.5h3.38v-6.68Z" />
+        </svg>
+      ),
+    },
+    {
+      id: "reddit",
+      name: "Reddit",
+      hoverStyle: "hover:bg-[#FF4500] hover:text-white hover:border-[#FF4500]",
+      onClick: () =>
+        openPopup(
+          `https://www.reddit.com/submit?url=${encodeURIComponent(
+            getShareUrl()
+          )}&title=${encodeURIComponent(title)}`
+        ),
+      icon: (
+        <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+          <path d="M24 12.07c0-1.3-.95-2.36-2.2-2.53-.38-.05-.75.04-1.08.23a11.35 11.35 0 0 0-5.43-1.69l1.04-4.88 3.38.72a1.76 1.76 0 0 0 1.73 1.45 1.76 1.76 0 1 0-1.57-2.54l-3.79-.8a.46.46 0 0 0-.55.36l-1.16 5.45a11.42 11.42 0 0 0-5.65 1.68 2.55 2.55 0 0 0-1.09-.23A2.54 2.54 0 0 0 0 12.04c0 .93.5 1.74 1.24 2.18-.05.26-.08.53-.08.81 0 3.7 4.44 6.7 9.91 6.7 5.47 0 9.91-3 9.91-6.7 0-.28-.03-.55-.08-.81A2.54 2.54 0 0 0 24 12.07ZM6.67 13.78a1.45 1.45 0 1 1 2.9 0 1.45 1.45 0 0 1-2.9 0Zm8.85 4.39c-1.08 1.08-2.85 1.15-3.52 1.15s-2.44-.07-3.52-1.15a.46.46 0 0 1 .65-.65c.78.78 2.04.88 2.87.88s2.09-.1 2.87-.88a.46.46 0 0 1 .65.65Zm-.19-2.94a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9Z" />
+        </svg>
+      ),
+    },
+    {
       id: "pinterest",
       name: "Pinterest",
       hoverStyle: "hover:bg-[#E60023] hover:text-white hover:border-[#E60023]",

@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ShieldCheck, Smartphone, HardDrive } from "lucide-react";
 
 const quickLinks = [
   { label: "About Us", href: "/about-us" },
@@ -8,24 +7,18 @@ const quickLinks = [
   { label: "Terms & Conditions", href: "/terms-and-conditions" },
 ];
 
-const apkSpecs = [
-  { label: "Verified Safe APK", icon: ShieldCheck },
-  { label: "Android 5.0+", icon: Smartphone },
-  { label: "309.97 MB", icon: HardDrive },
-];
-
 export default function Footer() {
   return (
     <footer className="bg-[#042419] text-white border-t border-[#057A55]/40">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        {/* Top Row: Left Brand + Paragraph + APK Specs | Right Quick Links */}
+        {/* Top Row: Left Brand + Paragraph | Right Quick Links */}
         <div className="flex flex-col md:flex-row md:items-start justify-between gap-10 pb-10">
           <div className="space-y-4 max-w-md">
-            <Link href="/" className="inline-flex items-center gap-3 w-fit group">
+            <Link href="/" className="inline-flex items-center gap-3 w-fit">
               <img
                 src="/after_motion _z.webp"
                 alt="After Motion Z Logo"
-                className="w-9 h-9 object-cover bg-[#192231] border border-white/15 group-hover:border-[#00F090] rounded-none transition"
+                className="w-9 h-9 object-cover bg-[#192231] border border-white/15 rounded-none"
               />
               <span className="text-base font-extrabold tracking-tight text-white">
                 AFTER MOTION <span className="text-[#00F090]">Z</span>
@@ -38,21 +31,6 @@ export default function Footer() {
               creative tools. Explore useful tutorials and practical tips to
               improve your editing skills and create professional-looking videos.
             </p>
-
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-mono text-gray-300">
-              {apkSpecs.map((item) => {
-                const IconComponent = item.icon;
-                return (
-                  <span
-                    key={item.label}
-                    className="inline-flex items-center gap-1.5"
-                  >
-                    <IconComponent className="w-3.5 h-3.5 text-[#00F090]" />
-                    <span>{item.label}</span>
-                  </span>
-                );
-              })}
-            </div>
           </div>
 
           <div className="md:min-w-[200px]">
