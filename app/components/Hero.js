@@ -44,7 +44,7 @@ export default function Hero() {
             {/* Compact Sharp CTA Buttons + ShareButton */}
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <a
-                href="#download"
+                href="/download"
                 className="inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#046C4E] text-white text-sm font-semibold px-5 py-2.5 rounded-none transition"
               >
                 <Download className="w-4 h-4 text-[#00F090]" />

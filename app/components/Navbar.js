@@ -37,13 +37,13 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
-            <a
-              href="#download"
+            <Link
+              href="/download"
               className="inline-flex items-center gap-2 bg-[#042419] hover:bg-[#057A55] text-white text-sm font-semibold px-4 py-2 rounded-none transition"
             >
               <Download className="w-4 h-4 text-[#00F090]" />
               Download APK
-            </a>
+            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -70,14 +70,14 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          <a
-            href="#download"
+          <Link
+            href="/download"
             onClick={() => setIsOpen(false)}
             className="mt-3 w-full inline-flex items-center justify-center gap-2 bg-[#042419] hover:bg-[#057A55] text-white text-sm font-semibold px-4 py-2.5 rounded-none"
           >
             <Download className="w-4 h-4 text-[#00F090]" />
             Download APK
-          </a>
+          </Link>
         </div>
       )}
     </header>

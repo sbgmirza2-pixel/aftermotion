@@ -1,15 +1,10 @@
 import Link from "next/link";
 
-const quickLinks = [
-  { label: "About", href: "/#about" },
-  { label: "Features", href: "/#features" },
-  { label: "Install", href: "/#install" },
-  { label: "Tips", href: "/#tips" },
-  { label: "Why Choose", href: "/#why-choose" },
-  { label: "Comparison", href: "/#comparison" },
-  { label: "Troubleshooting", href: "/#troubleshooting" },
-  { label: "FAQs", href: "/faqs" },
-  { label: "Conclusion", href: "/#conclusion" },
+const footerLinks = [
+  { label: "About Us", href: "/about-us" },
+  { label: "Contact Us", href: "/contact-us" },
+  { label: "Privacy Policy", href: "/privacy-policy" },
+  { label: "Terms and Conditions", href: "/terms-and-conditions" },
 ];
 
 export default function Footer() {
@@ -32,9 +27,9 @@ export default function Footer() {
             aria-label="Footer Navigation"
             className="flex flex-wrap gap-x-6 gap-y-2"
           >
-            {quickLinks.map((item) => (
+            {footerLinks.map((item) => (
               <Link
-                key={item.label}
+                key={item.href}
                 href={item.href}
                 className="text-xs sm:text-sm text-gray-300 hover:text-[#00F090] transition"
               >
