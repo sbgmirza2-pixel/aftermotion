@@ -121,7 +121,7 @@ export default function Hero() {
               </div>
 
               {/* Clean Rows for Remaining Specs */}
-              <div className="divide-y divide-gray-200 border border-gray-200 bg-white mb-4">
+              <div className="divide-y divide-gray-200 border border-gray-200 bg-white">
                 {secondarySpecs.map((item) => (
                   <div
                     key={item.label}
@@ -136,15 +136,6 @@ export default function Hero() {
                   </div>
                 ))}
               </div>
-
-              {/* Compact Download Button */}
-              <a
-                href="#download"
-                className="w-full inline-flex items-center justify-center gap-2 bg-[#042419] hover:bg-[#057A55] text-white font-semibold py-2.5 px-4 rounded-none transition text-sm"
-              >
-                <Download className="w-4 h-4 text-[#00F090]" />
-                Download APK (309.97 MB)
-              </a>
             </div>
           </div>
         </div>

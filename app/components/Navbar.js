@@ -14,19 +14,16 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-xs border-b border-gray-200">
+    <header className="sticky top-0 z-50 w-full bg-[#F8FAFC]/95 backdrop-blur-xs border-b border-gray-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Brand Logo */}
-          <Link href="/" className="flex items-center gap-3 group">
+          {/* Brand Logo (Text removed, slightly shifted inward) */}
+          <Link href="/" className="flex items-center ml-2 sm:ml-8 group">
             <img
               src="/after_motion%20_z.webp"
               alt="After Motion Z Logo"
               className="w-9 h-9 object-cover bg-[#192231] border border-gray-300 group-hover:border-[#057A55] rounded-none transition"
             />
-            <span className="text-[#042419] font-extrabold text-lg tracking-tight">
-              After Motion <span className="text-[#057A55]">Z</span>
-            </span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -62,7 +59,7 @@ export default function Navbar() {
 
       {/* Mobile Dropdown */}
       {isOpen && (
-        <div className="md:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-4 space-y-2">
+        <div className="md:hidden bg-[#F8FAFC] border-b border-gray-200 px-4 pt-2 pb-4 space-y-2">
           {navLinks.map((link) => (
             <Link
               key={link.name}
