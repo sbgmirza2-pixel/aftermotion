@@ -1,4 +1,4 @@
-import { blogsData } from "../lib/blogsData";
+import { blogsData } from "./lib/blogsData";
 
 export default function sitemap() {
   const baseUrl = "https://aftermotionz.com";
