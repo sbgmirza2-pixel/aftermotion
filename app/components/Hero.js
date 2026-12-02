@@ -1,4 +1,5 @@
-import { Download, ShieldCheck, Smartphone, HardDrive } from "lucide-react";
+import Link from "next/link";
+import { Download, BookOpen, ShieldCheck, Smartphone, HardDrive } from "lucide-react";
 import ShareButton from "./ShareButton";
 
 const primarySpecs = [
@@ -51,12 +52,13 @@ export default function Hero() {
                 Download APK
               </a>
 
-              <a
-                href="#features"
+              <Link
+                href="/guides"
                 className="inline-flex items-center justify-center gap-2 bg-[#F8FAFC] hover:bg-gray-100 text-[#042419] text-sm font-semibold px-5 py-2.5 rounded-none border border-gray-300 transition"
               >
-                Explore Features
-              </a>
+                <BookOpen className="w-4 h-4 text-[#057A55]" />
+                Guides
+              </Link>
 
               <ShareButton
                 title="After Motion Z APK"

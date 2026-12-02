@@ -1,18 +1,37 @@
+import Link from "next/link";
+
 const problems = [
   {
     issue: "App Crashes or Freezes",
+    issueHref: "/guides/fix-lagging-issues-after-motion-z",
     solution:
       "App crashes or freezes can be caused due to low RAM, limited storage, or many apps running in the background. Close unnecessary apps and restart the phone.",
   },
   {
     issue: "Video Export is Stuck",
-    solution:
-      "Video export may be stuck because of low phone storage. Reduce the video resolution. Remove heavy effects and try a shorter section first.",
+    issueHref: "/guides/fix-export-failed-error-after-motion-z",
+    solution: (
+      <>
+        Video export may be stuck because of low phone storage. Reduce the
+        video resolution. Remove heavy effects and try a shorter section first.
+      </>
+    ),
   },
   {
     issue: "Low Video Quality",
-    solution:
-      "Use high-quality and original video. Export the video at the resolution required for the project. Avoid excessive zooming and use a suitable bitrate.",
+    solution: (
+      <>
+        Use high-quality and original video. Export the video at the resolution
+        required for the project. Avoid excessive{" "}
+        <Link
+          href="/guides/smooth-zoom-effects-after-motion-z"
+          className="text-[#057A55] font-semibold underline underline-offset-4 hover:text-[#042419] transition-colors"
+        >
+          zooming
+        </Link>{" "}
+        and use a suitable bitrate.
+      </>
+    ),
   },
   {
     issue: "Effects are not working",
@@ -26,8 +45,20 @@ const problems = [
   },
   {
     issue: "Keyframe Movement Problem",
-    solution:
-      "This can happen when keyframes are placed too close together, or the movement is not properly adjusted. Use fewer keyframes to increase the distance between them.",
+    issueHref: "/guides/use-graph-editor-after-motion-z",
+    solution: (
+      <>
+        This can happen when{" "}
+        <Link
+          href="/guides/how-to-use-keyframes-in-after-motion-z"
+          className="text-[#057A55] font-semibold underline underline-offset-4 hover:text-[#042419] transition-colors"
+        >
+          keyframes
+        </Link>{" "}
+        are placed too close together, or the movement is not properly adjusted.
+        Use fewer keyframes to increase the distance between them.
+      </>
+    ),
   },
   {
     issue: "Project Loss or Corruption",
@@ -65,7 +96,16 @@ export default function Troubleshooting() {
                   0{index + 1}
                 </span>
                 <h3 className="text-base font-bold text-[#042419]">
-                  {item.issue}
+                  {item.issueHref ? (
+                    <Link
+                      href={item.issueHref}
+                      className="hover:text-[#057A55] underline underline-offset-4 transition-colors"
+                    >
+                      {item.issue}
+                    </Link>
+                  ) : (
+                    item.issue
+                  )}
                 </h3>
               </div>
               <p className="text-sm text-[#374151] leading-relaxed flex-1">
