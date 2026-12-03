@@ -1,24 +1,5 @@
-import Link from "next/link";
-
 const tipsList = [
-  <span key="0">
-    Play with{" "}
-    <Link
-      href="/guides/how-to-use-keyframes-in-after-motion-z"
-      className="text-[#057A55] font-semibold underline underline-offset-4 hover:text-[#042419] transition-colors"
-    >
-      keyframes
-    </Link>{" "}
-    because keyframes are the magic points in your video that tell it when to
-    change. Use them to make cool animations and{" "}
-    <Link
-      href="/guides/create-smooth-transitions-after-motion-z"
-      className="text-[#057A55] font-semibold underline underline-offset-4 hover:text-[#042419] transition-colors"
-    >
-      transitions
-    </Link>
-    .
-  </span>,
+  "Play with keyframes because keyframes are the magic points in your video that tell it when to change. Use them to make cool animations and transitions.",
   "Use Layers Smartly. Layers are a method for working on different parts of your video. Use them to add effects, text, and music without ruining your main video.",
   "Test Other Effects. Don’t be afraid to experiment with different effects and filters. You may find your lovely new style.",
   "Save Your Work. You won’t lose any of your favourite creations.",

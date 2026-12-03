@@ -1,24 +1,8 @@
-import Link from "next/link";
-
 const featuresList = [
   {
     title: "Keyframe Animation",
-    titleHref: "/guides/how-to-use-keyframes-in-after-motion-z",
-    description: (
-      <>
-        Keyframe Animation is used to describe how an element moves. You can
-        change its position, size, angle, or other settings at different points.
-        This helps in smooth transitions from one scene to the other. It is good
-        for{" "}
-        <Link
-          href="/guides/smooth-zoom-effects-after-motion-z"
-          className="text-[#057A55] font-semibold underline underline-offset-4 hover:text-[#042419] transition-colors"
-        >
-          zoom effects
-        </Link>
-        , moving text, and creative motion.
-      </>
-    ),
+    description:
+      "Keyframe Animation is used to describe how an element moves. You can change its position, size, angle, or other settings at different points. This helps in smooth transitions from one scene to the other. It is good for zoom effects, moving text, and creative motion.",
   },
   {
     title: "Multi Layer Editing",
@@ -42,7 +26,6 @@ const featuresList = [
   },
   {
     title: "High Quality Export",
-    titleHref: "/guides/best-export-settings-after-motion-z",
     description:
       "High Quality Export will help you to save your project in a clear format. You can choose settings that suit your final video. The exported file will retain the details of your edited footage. It is helpful when you want to share videos on various platforms.",
   },
@@ -53,7 +36,6 @@ const featuresList = [
   },
   {
     title: "Video Transition",
-    titleHref: "/guides/create-smooth-transitions-after-motion-z",
     description:
       "Video Transition helps to merge two clips in a smooth way. There are different transitions to get from one scene to another and smooth out transitions between clips. Transitions are useful for short videos as well as for longer projects.",
   },
@@ -120,16 +102,7 @@ export default function Features() {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-lg font-bold text-[#042419]">
-                  {feature.titleHref ? (
-                    <Link
-                      href={feature.titleHref}
-                      className="hover:text-[#057A55] underline underline-offset-4 transition-colors"
-                    >
-                      {feature.title}
-                    </Link>
-                  ) : (
-                    feature.title
-                  )}
+                  {feature.title}
                 </h3>
               </div>
               <p className="text-sm text-[#374151] leading-relaxed">
