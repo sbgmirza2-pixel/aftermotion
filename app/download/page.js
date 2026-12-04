@@ -37,6 +37,18 @@ const installationSteps = [
   },
 ];
 
+const alternateDownloadLinks = [
+  "Alternate Download Link v5.0.273.1028417",
+  "Alternate Download Link v5.0.273.1028414",
+  "Alternate Download Link v5.0.273.1028413",
+  "Alternate Download Link v5.0.273.1028412",
+  "Alternate Download Link v5.0.272.1028407",
+  "Alternate Download Link v5.0.272.1028406",
+  "Alternate Download Link v5.0.272.1028401",
+  "Alternate Download Link v5.0.272.1028400",
+  "Alternate Download Link v5.0.256.1002290",
+];
+
 export default function DownloadPage() {
   const totalSeconds = 10;
   const [secondsLeft, setSecondsLeft] = useState(totalSeconds);
@@ -108,7 +120,7 @@ export default function DownloadPage() {
         <section className="bg-white text-[#111827] py-12 lg:py-16 border-b border-gray-200">
           <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-              {/* Left Editorial Heading, Square Moving-Light Timer & Action */}
+              {/* Left Editorial Heading, Square Moving-Light Timer, Action & Alternate Links */}
               <div className="lg:col-span-5 space-y-6">
                 <div className="border-l-4 border-[#057A55] pl-4">
                   <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#042419] leading-tight">
@@ -150,7 +162,7 @@ export default function DownloadPage() {
                         className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3 rounded-none transition"
                       >
                         <Download className="w-4 h-4 text-[#00F090]" />
-                        <span>Download</span>
+                        <span>Download After Motion Z APK v5.0.273.1028427</span>
                       </a>
                     ) : (
                       <button
@@ -158,10 +170,27 @@ export default function DownloadPage() {
                         disabled
                         className="w-full inline-flex items-center justify-center gap-2 bg-[#F8FAFC] text-[#4B5563] border border-gray-300 text-sm font-semibold px-5 py-3 rounded-none cursor-not-allowed tabular-nums"
                       >
-                        <span>Download in {secondsLeft}s</span>
+                        <span>
+                          Download After Motion Z APK v5.0.273.1028427 in{" "}
+                          {secondsLeft}s
+                        </span>
                       </button>
                     )}
                   </div>
+                </div>
+
+                {/* Alternate Download Link Buttons */}
+                <div className="pt-4 border-t border-gray-200 flex flex-col gap-3">
+                  {alternateDownloadLinks.map((label) => (
+                    <a
+                      key={label}
+                      href="#installation-steps"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3 rounded-none border border-[#042419] transition"
+                    >
+                      <Download className="w-4 h-4 text-[#00F090] shrink-0" />
+                      <span>{label}</span>
+                    </a>
+                  ))}
                 </div>
               </div>
 

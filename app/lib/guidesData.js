@@ -13,12 +13,8 @@ export const guidesData = [
       "Learn how to use keyframes in After Motion Z to move images, animate text, create zoom effects, and control movement in your videos.",
     inlineLinks: [
       {
-        phrase: "zoom effects",
+        phrase: "How to Create Smooth Zoom Effects in After Motion Z",
         href: "/guides/smooth-zoom-effects-after-motion-z",
-      },
-      {
-        phrase: "easing or graph controls",
-        href: "/guides/use-graph-editor-after-motion-z",
       },
     ],
     sections: [
@@ -82,7 +78,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Keyframes let you control how images, text, and other elements move and change in After Motion Z. You can use them to move objects, create zoom effects, rotate images, and add fade effects. Start with simple animations and check the results in the preview. As you try different settings, you can explore more ways to animate your videos.",
+          "Keyframes let you control how images, text, and other elements move and change in After Motion Z. You can use them to move objects, create zoom effects, rotate images, and add fade effects. Start with simple animations and check the results in the preview. As you try different settings, you can explore more ways to animate your videos, or follow How to Create Smooth Zoom Effects in After Motion Z.",
         ],
       },
     ],
@@ -101,12 +97,8 @@ export const guidesData = [
       "Learn how to create smooth zoom effects in After Motion Z using keyframes, scale adjustments, and timing for natural-looking video animations.",
     inlineLinks: [
       {
-        phrase: "keyframes",
-        href: "/guides/how-to-use-keyframes-in-after-motion-z",
-      },
-      {
-        phrase: "easing or graph controls",
-        href: "/guides/use-graph-editor-after-motion-z",
+        phrase: "How to Add Motion Blur in After Motion Z",
+        href: "/guides/motion-blur-after-motion-z",
       },
     ],
     sections: [
@@ -169,7 +161,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating smooth zoom effects in After Motion Z starts with changing the scale of an image or video using keyframes. You can increase the value for a zoom-in or lower it for a zoom-out. Pay attention to the time between keyframes, avoid extreme size changes, and check the result in the preview. These simple steps can help you create better zoom effects in your video edits.",
+          "Creating smooth zoom effects in After Motion Z starts with changing the scale of an image or video using keyframes. You can increase the value for a zoom-in or lower it for a zoom-out. Pay attention to the time between keyframes, avoid extreme size changes, and check the result in the preview. These simple steps can help you create better zoom effects in your video edits, and you can also see How to Add Motion Blur in After Motion Z for fast movements.",
         ],
       },
     ],
@@ -178,7 +170,7 @@ export const guidesData = [
     slug: "motion-blur-after-motion-z",
     title: "How to Add Motion Blur in After Motion Z",
     excerpt:
-    "Learn how to add motion blur in After Motion Z to give moving text, images, and video elements a smoother, more natural appearance.",
+      "Learn how to add motion blur in After Motion Z to give moving text, images, and video elements a smoother, more natural appearance.",
     category: "Effects",
     publishedAt: "2026-12-02",
     readTime: "4 min read",
@@ -188,12 +180,8 @@ export const guidesData = [
       "Learn how to add motion blur in After Motion Z to give moving text, images, and video elements a smoother, more natural appearance.",
     inlineLinks: [
       {
-        phrase: "smooth zoom effects",
-        href: "/guides/smooth-zoom-effects-after-motion-z",
-      },
-      {
-        phrase: "smooth transitions",
-        href: "/guides/create-smooth-transitions-after-motion-z",
+        phrase: "How to Create Beat Sync Edits in After Motion Z",
+        href: "/guides/create-beat-sync-edits-after-motion-z",
       },
     ],
     sections: [
@@ -258,7 +246,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Motion blur makes fast movements look smoother and improves the appearance of text, images, and transitions. Apply it where it suits the animation, keep the effect subtle, and check the final result before saving your video. A balanced amount of blur can help your edits look more polished without hiding important details.",
+          "Motion blur makes fast movements look smoother and improves the appearance of text, images, and transitions. Apply it where it suits the animation, keep the effect subtle, and check the final result before saving your video. A balanced amount of blur can help your edits look more polished without hiding important details, as you can also see in How to Create Beat Sync Edits in After Motion Z.",
         ],
       },
     ],
@@ -277,12 +265,8 @@ export const guidesData = [
       "Learn how to create beat sync edits in After Motion Z by matching clips, keyframes, and visual effects with music beats.",
     inlineLinks: [
       {
-        phrase: "keyframes",
-        href: "/guides/how-to-use-keyframes-in-after-motion-z",
-      },
-      {
-        phrase: "zoom",
-        href: "/guides/smooth-zoom-effects-after-motion-z",
+        phrase: "How to Use Graph Editor in After Motion Z",
+        href: "/guides/use-graph-editor-after-motion-z",
       },
     ],
     sections: [
@@ -348,7 +332,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating beat sync edits in After Motion Z starts with choosing suitable music and identifying the right moments for visual changes. Arrange your clips around the rhythm, add keyframe movements, and use effects where they support the soundtrack. Review the complete video and adjust any timing that feels out of place.",
+          "Creating beat sync edits in After Motion Z starts with choosing suitable music and identifying the right moments for visual changes. Arrange your clips around the rhythm, add keyframe movements, and use effects where they support the soundtrack. Review the complete video and adjust any timing that feels out of place, and check How to Use Graph Editor in After Motion Z if you want to adjust movement speed.",
         ],
       },
     ],
@@ -356,7 +340,8 @@ export const guidesData = [
   {
     slug: "use-graph-editor-after-motion-z",
     title: "How to Use Graph Editor in After Motion Z",
-    excerpt: "Learn how to use Graph Editor in After Motion Z to understand animation curves, adjust keyframe speed, and create controlled movements.",
+    excerpt:
+      "Learn how to use Graph Editor in After Motion Z to understand animation curves, adjust keyframe speed, and create controlled movements.",
     category: "Animation",
     publishedAt: "2026-12-02",
     readTime: "4 min read",
@@ -366,12 +351,8 @@ export const guidesData = [
       "Learn how to use Graph Editor in After Motion Z to understand animation curves, adjust keyframe speed, and create controlled movements.",
     inlineLinks: [
       {
-        phrase: "keyframes",
-        href: "/guides/how-to-use-keyframes-in-after-motion-z",
-      },
-      {
-        phrase: "zoom",
-        href: "/guides/smooth-zoom-effects-after-motion-z",
+        phrase: "How to Create Smooth Transitions in After Motion Z",
+        href: "/guides/create-smooth-transitions-after-motion-z",
       },
     ],
     sections: [
@@ -452,7 +433,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "The Graph Editor helps control how animated properties change between keyframes. Start with a simple movement, learn the available easing styles, and adjust editable curves if your version supports them. Choosing a suitable speed pattern can give text, images, and other elements more controlled movement.",
+          "The Graph Editor helps control how animated properties change between keyframes. Start with a simple movement, learn the available easing styles, and adjust editable curves if your version supports them. Choosing a suitable speed pattern can give text, images, and other elements more controlled movement, as covered in How to Create Smooth Transitions in After Motion Z.",
         ],
       },
     ],
@@ -460,7 +441,8 @@ export const guidesData = [
   {
     slug: "fix-export-failed-error-after-motion-z",
     title: "How to Fix Export Failed Error in After Motion Z",
-    excerpt: "Fix the export failed error in After Motion Z by checking storage, missing files, heavy effects, and video export settings.",
+    excerpt:
+      "Fix the export failed error in After Motion Z by checking storage, missing files, heavy effects, and video export settings.",
     category: "Troubleshooting",
     publishedAt: "2026-12-02",
     readTime: "5 min read",
@@ -470,11 +452,7 @@ export const guidesData = [
       "Fix the export failed error in After Motion Z by checking storage, missing files, heavy effects, and video export settings.",
     inlineLinks: [
       {
-        phrase: "export settings",
-        href: "/guides/best-export-settings-after-motion-z",
-      },
-      {
-        phrase: "lagging issues",
+        phrase: "How to Fix Lagging Issues in After Motion Z",
         href: "/guides/fix-lagging-issues-after-motion-z",
       },
     ],
@@ -558,7 +536,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "An export failed error in After Motion Z can have several causes, including storage limitations, missing media, and demanding project settings. Check the simple problems first, then test your export settings and project layers. Keep a backup of your work before making major changes so you can troubleshoot without losing your edits.",
+          "An export failed error in After Motion Z can have several causes, including storage limitations, missing media, and demanding project settings. Check the simple problems first, then test your export settings and project layers. Keep a backup of your work before making major changes so you can troubleshoot without losing your edits, or see How to Fix Lagging Issues in After Motion Z if playback itself is slow.",
         ],
       },
     ],
@@ -567,7 +545,7 @@ export const guidesData = [
     slug: "fix-lagging-issues-after-motion-z",
     title: "How to Fix Lagging Issues in After Motion Z",
     excerpt:
-       "Learn how to fix lagging issues in After Motion Z by checking device performance, reducing effects, and optimizing project settings.",
+      "Learn how to fix lagging issues in After Motion Z by checking device performance, reducing effects, and optimizing project settings.",
     category: "Troubleshooting",
     publishedAt: "2026-12-02",
     readTime: "5 min read",
@@ -577,12 +555,8 @@ export const guidesData = [
       "Learn how to fix lagging issues in After Motion Z by reducing heavy effects, freeing storage, managing layers, and improving preview playback.",
     inlineLinks: [
       {
-        phrase: "export settings",
+        phrase: "Best Export Settings for After Motion Z",
         href: "/guides/best-export-settings-after-motion-z",
-      },
-      {
-        phrase: "export failed error",
-        href: "/guides/fix-export-failed-error-after-motion-z",
       },
     ],
     sections: [
@@ -666,7 +640,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Lagging in After Motion Z can interrupt editing and make timeline playback difficult. Start by closing unused apps, checking storage, and reducing unnecessary effects. If the problem continues, review your preview settings and restart your phone. Keeping projects organized can also help your device handle demanding edits.",
+          "Lagging in After Motion Z can interrupt editing and make timeline playback difficult. Start by closing unused apps, checking storage, and reducing unnecessary effects. If the problem continues, review your preview settings and restart your phone. Keeping projects organized can also help your device handle demanding edits, and you can review Best Export Settings for After Motion Z before saving your video.",
         ],
       },
     ],
@@ -685,8 +659,8 @@ export const guidesData = [
       "Find the best After Motion Z export settings for resolution, frame rate, bitrate, and video format to save clear videos with manageable file sizes.",
     inlineLinks: [
       {
-        phrase: "export failed error",
-        href: "/guides/fix-export-failed-error-after-motion-z",
+        phrase: "How to Use Keyframes in After Motion Z",
+        href: "/guides/how-to-use-keyframes-in-after-motion-z",
       },
     ],
     sections: [
@@ -778,7 +752,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "The best export settings for After Motion Z depend on your footage and where you plan to share the video. For most everyday projects, 1080p at 30 FPS is a good starting point. Choose a suitable bitrate, check the aspect ratio, and review the exported file before sharing it.",
+          "The best export settings for After Motion Z depend on your footage and where you plan to share the video. For most everyday projects, 1080p at 30 FPS is a good starting point. Choose a suitable bitrate, check the aspect ratio, and review the exported file before sharing it, and see How to Use Keyframes in After Motion Z to animate elements cleanly.",
         ],
       },
     ],
@@ -787,7 +761,7 @@ export const guidesData = [
     slug: "create-smooth-transitions-after-motion-z",
     title: "How to Create Smooth Transitions in After Motion Z",
     excerpt:
-       "Learn how to create smooth transitions in After Motion Z using keyframes, zoom effects, fades, and slide movements to connect video clips naturally.",
+      "Learn how to create smooth transitions in After Motion Z using keyframes, zoom effects, fades, and slide movements to connect video clips naturally.",
     category: "Transitions",
     publishedAt: "2026-12-02",
     readTime: "4 min read",
@@ -797,16 +771,8 @@ export const guidesData = [
       "Learn how to create smooth transitions in After Motion Z using keyframes, zoom effects, fades, and slide movements to connect video clips naturally.",
     inlineLinks: [
       {
-        phrase: "keyframes",
-        href: "/guides/how-to-use-keyframes-in-after-motion-z",
-      },
-      {
-        phrase: "zoom",
-        href: "/guides/smooth-zoom-effects-after-motion-z",
-      },
-      {
-        phrase: "easing option",
-        href: "/guides/use-graph-editor-after-motion-z",
+        phrase: "How to Fix Export Failed Error in After Motion Z",
+        href: "/guides/fix-export-failed-error-after-motion-z",
       },
     ],
     sections: [
@@ -886,7 +852,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating smooth transitions in After Motion Z starts with choosing how two clips should connect. Use suitable movements, control their timing with keyframes, and keep both scenes visually aligned. Preview the complete change and remove effects that distract from the video.",
+          "Creating smooth transitions in After Motion Z starts with choosing how two clips should connect. Use suitable movements, control their timing with keyframes, and keep both scenes visually aligned. Preview the complete change and remove effects that distract from the video, and check How to Fix Export Failed Error in After Motion Z if you run into saving issues.",
         ],
       },
     ],

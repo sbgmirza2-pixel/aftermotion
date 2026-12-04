@@ -13,15 +13,7 @@ export const blogsData = [
       "Discover how After Motion Z stands out on Android with keyframe animation tools, lightweight performance, multi-layer editing, and a clean interface.",
     inlineLinks: [
       {
-        phrase: "After Motion Z",
-        href: "/",
-      },
-      {
-        phrase: "multi-layer editing",
-        href: "/blogs/best-ways-to-use-after-motion-z-for-video-editing",
-      },
-      {
-        phrase: "work with keyframes",
+        phrase: "Top Tips for New After Motion Z Users",
         href: "/blogs/top-tips-for-new-after-motion-z-users",
       },
     ],
@@ -53,7 +45,7 @@ export const blogsData = [
       {
         heading: "Simple Interface and Easy-to-Use Controls",
         paragraphs: [
-          "A simple layout makes video editing more comfortable. Motion Z keeps its editing tools within easy reach, so users can find the options they need without searching through different menus. Beginners can take their time exploring the features, while experienced editors can focus on their projects and make adjustments as they work.",
+          "A simple layout makes video editing more comfortable. Motion Z keeps its editing tools within easy reach, so users can find the options they need without searching through different menus. Beginners can take their time exploring the features, as covered in Top Tips for New After Motion Z Users, while experienced editors can focus on their projects and make adjustments as they work.",
         ],
       },
       {
@@ -77,16 +69,8 @@ export const blogsData = [
       "Explore practical tips for using keyframes, multi-layer editing, and real-time preview in After Motion Z for smoother Android video creation.",
     inlineLinks: [
       {
-        phrase: "After Motion Z",
+        phrase: "Why Is After Motion Z Different From Other Video Editors?",
         href: "/blogs/why-is-after-motion-z-different-from-other-video-editors",
-      },
-      {
-        phrase: "Multi-layer editing",
-        href: "/blogs/why-is-after-motion-z-different-from-other-video-editors",
-      },
-      {
-        phrase: "real-time preview",
-        href: "/blogs/top-tips-for-new-after-motion-z-users",
       },
     ],
     sections: [
@@ -94,7 +78,7 @@ export const blogsData = [
         heading: null,
         paragraphs: [
           "Alongside the Motion Z application, there are also various video editing functions which can be used on an Android phone. This includes; special effects and animation as well as the ability to edit using several layers. It is therefore possible to further personalise videos. Understanding how to utilise these functions can both improve and simplify your video editing.",
-          "Below are some top tips to aid your use of After Motion Z and its editing functionality.",
+          "If you want to know more about what sets the app apart on Android, check Why Is After Motion Z Different From Other Video Editors? Below are some top tips to aid your use of After Motion Z and its editing functionality.",
         ],
       },
       {
@@ -136,15 +120,7 @@ export const blogsData = [
       "New to After Motion Z? Start with basic editing, real-time previews, keyframe movement, and proper export settings for clean Android videos.",
     inlineLinks: [
       {
-        phrase: "After Motion Z",
-        href: "/blogs/why-is-after-motion-z-different-from-other-video-editors",
-      },
-      {
-        phrase: "real-time preview",
-        href: "/blogs/best-ways-to-use-after-motion-z-for-video-editing",
-      },
-      {
-        phrase: "Keyframes control how different elements move",
+        phrase: "Best Ways to Use After Motion Z for Video Editing",
         href: "/blogs/best-ways-to-use-after-motion-z-for-video-editing",
       },
     ],
@@ -183,7 +159,7 @@ export const blogsData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Learning After Motion Z takes a little practice, so start with the basic editing tools and get familiar with each feature. Try simple edits, add animations, and use the preview option to check your work. As you gain experience, explore more advanced tools and find an editing style that works best for your videos.",
+          "Learning After Motion Z takes a little practice, so start with the basic editing tools and get familiar with each feature. Try simple edits, add animations, and use the preview option to check your work. As you gain experience, explore more advanced tools, as shared in Best Ways to Use After Motion Z for Video Editing, and find an editing style that works best for your videos.",
         ],
       },
     ],
@@ -191,5 +167,5 @@ export const blogsData = [
 ];
 
 export function getBlogBySlug(slug) {
-  return blogsData.find((post) => post.slug === slug);
-}
+  return blogsData.find((post) => post.slug === slug);}
+  
