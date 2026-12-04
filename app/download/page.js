@@ -37,16 +37,48 @@ const installationSteps = [
   },
 ];
 
+const primaryDownload = {
+  label: "Download After Motion Z APK v5.0.273.1028427",
+  href: "https://apkdownloader.cc/storage/files/2026/11/after.motion.z.apk.v5.0.273.1028427.apk",
+};
+
 const alternateDownloadLinks = [
-  "Alternate Download Link v5.0.273.1028417",
-  "Alternate Download Link v5.0.273.1028414",
-  "Alternate Download Link v5.0.273.1028413",
-  "Alternate Download Link v5.0.273.1028412",
-  "Alternate Download Link v5.0.272.1028407",
-  "Alternate Download Link v5.0.272.1028406",
-  "Alternate Download Link v5.0.272.1028401",
-  "Alternate Download Link v5.0.272.1028400",
-  "Alternate Download Link v5.0.256.1002290",
+  {
+    label: "Alternate Download Link v5.0.273.1028417",
+    href: "https://apkdownloader.cc/storage/files/2026/03/after.motion.z.apk.v5.0.273.1028417.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.273.1028414",
+    href: "https://apkdownloader.cc/storage/files/2026/01/after.motion.z.apk.v5.0.273.1028414.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.273.1028413",
+    href: "https://apkdownloader.cc/storage/files/2025/12/after.motion.z.apk.v5.0.273.1028413.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.273.1028412",
+    href: "https://apkdownloader.cc/storage/files/2025/12/after.motion.z.apk.v5.0.273.1028412.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.272.1028407",
+    href: "https://apkdownloader.cc/storage/files/2025/11/after.motion.z.apk.v5.0.272.1028407.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.272.1028406",
+    href: "https://apkdownloader.cc/storage/files/2025/10/after.motion.z.apk.v5.0.272.1028406.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.272.1028401",
+    href: "https://apkdownloader.cc/storage/files/2025/10/after.motion.z.apk.v5.0.272.1028401.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.272.1028400",
+    href: "https://apkdownloader.cc/storage/files/2025/09/after.motion.z.apk.v5.0.272.1028400.xapk",
+  },
+  {
+    label: "Alternate Download Link v5.0.256.1002290",
+    href: "https://apkdownloader.cc/storage/files/2025/07/after.motion.z.apk.v5.0.256.1002290.apk",
+  },
 ];
 
 export default function DownloadPage() {
@@ -126,9 +158,15 @@ export default function DownloadPage() {
                   Download
                 </h1>
                 <p className="mt-3 text-[#374151] text-base leading-relaxed">
-                  Your After Motion Z download will be ready shortly. Wait for
-                  the timer to finish, then download and install the file on
-                  your device.
+                  Your{" "}
+                  <Link
+                    href="/"
+                    className="font-semibold text-[#057A55] underline underline-offset-4 hover:text-[#042419] transition"
+                  >
+                    After Motion Z
+                  </Link>{" "}
+                  download will be ready shortly. Wait for the timer to finish,
+                  then download and install the file on your device.
                 </p>
               </div>
 
@@ -156,11 +194,13 @@ export default function DownloadPage() {
                 <div className="flex-1">
                   {isReady ? (
                     <a
-                      href="#installation-steps"
+                      href={primaryDownload.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3.5 rounded-none transition"
                     >
                       <Download className="w-4 h-4 text-[#00F090]" />
-                      <span>Download After Motion Z APK v5.0.273.1028427</span>
+                      <span>{primaryDownload.label}</span>
                     </a>
                   ) : (
                     <p className="text-sm font-medium text-[#4B5563] tabular-nums">
@@ -173,14 +213,16 @@ export default function DownloadPage() {
               {/* Alternate Download Link Buttons (Shown after timer finishes) */}
               {isReady && (
                 <div className="pt-6 border-t border-gray-200 max-w-2xl flex flex-col gap-3">
-                  {alternateDownloadLinks.map((label) => (
+                  {alternateDownloadLinks.map((item) => (
                     <a
-                      key={label}
-                      href="#installation-steps"
+                      key={item.href}
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3 rounded-none border border-[#042419] transition"
                     >
                       <Download className="w-4 h-4 text-[#00F090] shrink-0" />
-                      <span>{label}</span>
+                      <span>{item.label}</span>
                     </a>
                   ))}
                 </div>

@@ -17,12 +17,12 @@ export default function Navbar() {
     <header className="sticky top-0 z-50 w-full bg-[#F8FAFC]/95 backdrop-blur-xs border-b border-gray-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          {/* Brand Logo (Text removed, slightly shifted inward) */}
+          {/* Brand Logo */}
           <Link href="/" className="flex items-center ml-2 sm:ml-8 group">
             <img
               src="/after_motion%20_z.webp"
               alt="After Motion Z Logo"
-              className="w-9 h-9 object-cover bg-[#192231] border border-gray-300 group-hover:border-[#057A55] rounded-none transition"
+              className="w-10 h-10 sm:w-11 sm:h-11 object-cover bg-[#192231] border border-gray-300 group-hover:border-[#057A55] rounded-none transition"
             />
           </Link>
 

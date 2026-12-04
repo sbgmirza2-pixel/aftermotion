@@ -50,7 +50,7 @@ export const guidesData = [
         paragraphs: [
           "You can do more with keyframes than just move an element across the screen. They also let you change its size, turn it, or control how it appears in your video.",
           "Position: Position keyframes let you move images, text, and other elements around the screen. For example, you can make text slide in from the side or move an image from one corner to another.",
-          "Scale: Scale controls how big or small an element looks. Start with a smaller size, then increase it later in the timeline to create a zoom-in effect. You can lower the value to make the element zoom out.",
+          "Scale: Scale controls how big or small an element looks. Start with a smaller size, then increase it later in the timeline to create a zoom-in effect (covered in detail in How to Create Smooth Zoom Effects in After Motion Z). You can lower the value to make the element zoom out.",
           "Rotation: Rotation keyframes let you turn an element over time. You can use them to spin text, turn images, or add movement to simple graphics.",
           "You can also animate opacity if your selected layer has this option. Start with a low opacity value, then increase it to make the element appear gradually. Lower the value over time to make it fade out.",
         ],
@@ -78,7 +78,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Keyframes let you control how images, text, and other elements move and change in After Motion Z. You can use them to move objects, create zoom effects, rotate images, and add fade effects. Start with simple animations and check the results in the preview. As you try different settings, you can explore more ways to animate your videos, or follow How to Create Smooth Zoom Effects in After Motion Z.",
+          "Keyframes let you control how images, text, and other elements move and change in After Motion Z. You can use them to move objects, create zoom effects, rotate images, and add fade effects. Start with simple animations and check the results in the preview. As you try different settings, you can explore more ways to animate your videos.",
         ],
       },
     ],
@@ -145,7 +145,7 @@ export const guidesData = [
           "Avoid Large Changes: Very large scale changes can make an image look unnatural. Try smaller adjustments first.",
           "• Check the Image Quality: Zooming in too much can make an image look blurry, especially when using a low-resolution file.",
           "• Choose the Right Starting Point: Check where the subject appears before adding the zoom. The main object should stay in view throughout the animation.",
-          "• Preview Your Work: Play the full section and check whether the zoom fits with the rest of your edit.",
+          "• Preview Your Work: Play the full section and check whether the zoom fits with the rest of your edit, or see How to Add Motion Blur in After Motion Z for fast movements.",
         ],
       },
       {
@@ -161,7 +161,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating smooth zoom effects in After Motion Z starts with changing the scale of an image or video using keyframes. You can increase the value for a zoom-in or lower it for a zoom-out. Pay attention to the time between keyframes, avoid extreme size changes, and check the result in the preview. These simple steps can help you create better zoom effects in your video edits, and you can also see How to Add Motion Blur in After Motion Z for fast movements.",
+          "Creating smooth zoom effects in After Motion Z starts with changing the scale of an image or video using keyframes. You can increase the value for a zoom-in or lower it for a zoom-out. Pay attention to the time between keyframes, avoid extreme size changes, and check the result in the preview. These simple steps can help you create better zoom effects in your video edits.",
         ],
       },
     ],
@@ -219,7 +219,7 @@ export const guidesData = [
           "Text Animations: Apply motion blur to fast-moving text, such as titles that slide into the frame. It softens the edges during movement and gives the text a more polished appearance.",
           "Moving Images: Images that travel from one side of the screen to another can benefit from a small amount of blur. This works particularly well with quick position changes.",
           "Transitions: Some transitions use fast movements to switch between clips or scenes. Motion blur can soften these changes when the effect supports the selected layers.",
-          "Zoom and Shake Effects: Fast zooms and shake effects can benefit from motion blur. Keep the effect subtle so important details remain visible.",
+          "Zoom and Shake Effects: Fast zooms and shake effects can benefit from motion blur, especially in rhythm edits like How to Create Beat Sync Edits in After Motion Z. Keep the effect subtle so important details remain visible.",
         ],
       },
       {
@@ -246,7 +246,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Motion blur makes fast movements look smoother and improves the appearance of text, images, and transitions. Apply it where it suits the animation, keep the effect subtle, and check the final result before saving your video. A balanced amount of blur can help your edits look more polished without hiding important details, as you can also see in How to Create Beat Sync Edits in After Motion Z.",
+          "Motion blur makes fast movements look smoother and improves the appearance of text, images, and transitions. Apply it where it suits the animation, keep the effect subtle, and check the final result before saving your video. A balanced amount of blur can help your edits look more polished without hiding important details.",
         ],
       },
     ],
@@ -300,7 +300,7 @@ export const guidesData = [
           "Arrange your images and video clips so their changes follow the selected beats. Adjust the length of each clip instead of keeping every scene on screen for the same amount of time.",
           "For example, a longer clip can work during a quiet part of the song. When the music becomes faster, shorter clips can create a more energetic sequence.",
           "5. Add Keyframe Animations",
-          "Use keyframes to add movement to images, text, and other elements. Set the starting position or size, then add another keyframe to control where the movement should finish.",
+          "Use keyframes to add movement to images, text, and other elements. Set the starting position or size, then add another keyframe to control where the movement should finish, and see How to Use Graph Editor in After Motion Z if you want to adjust movement speed.",
           "For a simple beat effect, keep an image at its normal size before a strong bass hit and increase its size slightly at that moment. Small changes can create a noticeable effect without overwhelming the video.",
           "6. Add Effects at Selected Beats",
           "Use visual effects to highlight important moments in the song. A quick flash, shake, or zoom can work well with a strong beat, while a simple clip change may be enough for quieter sounds.",
@@ -332,7 +332,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating beat sync edits in After Motion Z starts with choosing suitable music and identifying the right moments for visual changes. Arrange your clips around the rhythm, add keyframe movements, and use effects where they support the soundtrack. Review the complete video and adjust any timing that feels out of place, and check How to Use Graph Editor in After Motion Z if you want to adjust movement speed.",
+          "Creating beat sync edits in After Motion Z starts with choosing suitable music and identifying the right moments for visual changes. Arrange your clips around the rhythm, add keyframe movements, and use effects where they support the soundtrack. Review the complete video and adjust any timing that feels out of place.",
         ],
       },
     ],
@@ -408,7 +408,7 @@ export const guidesData = [
         paragraphs: [
           "Text Animations: Easing can help text slide into position without stopping suddenly.",
           "Image Zooms: A gradual speed change can create a controlled zoom instead of a constant, mechanical movement.",
-          "Object Movement: Animation curves can control how an object travels across the screen and how it settles at its final position.",
+          "Object Movement: Animation curves can control how an object travels across the screen and how it settles at its final position, which also helps when you learn How to Create Smooth Transitions in After Motion Z.",
         ],
       },
       {
@@ -433,7 +433,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "The Graph Editor helps control how animated properties change between keyframes. Start with a simple movement, learn the available easing styles, and adjust editable curves if your version supports them. Choosing a suitable speed pattern can give text, images, and other elements more controlled movement, as covered in How to Create Smooth Transitions in After Motion Z.",
+          "The Graph Editor helps control how animated properties change between keyframes. Start with a simple movement, learn the available easing styles, and adjust editable curves if your version supports them. Choosing a suitable speed pattern can give text, images, and other elements more controlled movement.",
         ],
       },
     ],
@@ -499,7 +499,7 @@ export const guidesData = [
           "If you are unsure which setting to try, test a standard option such as 30 FPS when available.",
           "Avoid changing several export settings at once, so you can identify which adjustment helps.",
           "5. Reduce Heavy Effects and Layers",
-          "Projects with several animated layers, overlays, and visual effects can take longer to process. Make a backup first. Then temporarily remove unnecessary effects or disable demanding elements if your version allows it.",
+          "Projects with several animated layers, overlays, and visual effects can take longer to process. Make a backup first. Then temporarily remove unnecessary effects or disable demanding elements if your version allows it, and see How to Fix Lagging Issues in After Motion Z if playback itself is slow.",
           "Try exporting the project again. If it works, review the removed effects and add them back one at a time to identify which part may be causing the problem.",
           "6. Check Your Media Files",
           "Review the timeline for images, videos, and audio files that may have been moved, renamed, or deleted.",
@@ -536,7 +536,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "An export failed error in After Motion Z can have several causes, including storage limitations, missing media, and demanding project settings. Check the simple problems first, then test your export settings and project layers. Keep a backup of your work before making major changes so you can troubleshoot without losing your edits, or see How to Fix Lagging Issues in After Motion Z if playback itself is slow.",
+          "An export failed error in After Motion Z can have several causes, including storage limitations, missing media, and demanding project settings. Check the simple problems first, then test your export settings and project layers. Keep a backup of your work before making major changes so you can troubleshoot without losing your edits.",
         ],
       },
     ],
@@ -605,7 +605,7 @@ export const guidesData = [
           "5. Lower the Preview Quality",
           "Some versions provide preview resolution or playback quality controls. When available, select a lower preview setting while working on demanding sections.",
           "A lower preview resolution can reduce the processing required during playback. It does not automatically lower the quality of your final export because preview and export settings may be controlled separately.",
-          "Review the final video at the highest available preview quality before saving it.",
+          "Review the final video at the highest available preview quality before saving it, and see Best Export Settings for After Motion Z before exporting.",
           "6. Use Suitable Media Files",
           "Large, high-resolution clips can require more processing than smaller files. If your project contains several demanding video files, try using copies at a lower resolution for editing when your workflow supports them.",
           "Keep the original files in a safe location so you can use them for the final export if needed.",
@@ -640,7 +640,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Lagging in After Motion Z can interrupt editing and make timeline playback difficult. Start by closing unused apps, checking storage, and reducing unnecessary effects. If the problem continues, review your preview settings and restart your phone. Keeping projects organized can also help your device handle demanding edits, and you can review Best Export Settings for After Motion Z before saving your video.",
+          "Lagging in After Motion Z can interrupt editing and make timeline playback difficult. Start by closing unused apps, checking storage, and reducing unnecessary effects. If the problem continues, review your preview settings and restart your phone. Keeping projects organized can also help your device handle demanding edits.",
         ],
       },
     ],
@@ -696,7 +696,7 @@ export const guidesData = [
           "24 FPS: Often used for a film-style appearance.",
           "30 FPS: Suitable for general videos and many social media uploads.",
           "60 FPS: Useful for fast-moving footage when the original recording supports it.",
-          "Try to keep your export frame rate close to the frame rate of your source footage. Choosing 60 FPS does not automatically improve a video recorded at a lower frame rate.",
+          "Try to keep your export frame rate close to the frame rate of your source footage (and see How to Use Keyframes in After Motion Z to animate elements cleanly). Choosing 60 FPS does not automatically improve a video recorded at a lower frame rate.",
           "3. Choose a Suitable Video Bitrate",
           "Bitrate determines how much data is used to store each second of video. It affects file size and how much visual detail remains after compression.",
           "For a general 1080p project, around 8-12 Mbps can be a reasonable starting point at 30 FPS. Fast-moving footage or 60 FPS videos may need a higher bitrate to maintain similar visual quality.",
@@ -752,7 +752,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "The best export settings for After Motion Z depend on your footage and where you plan to share the video. For most everyday projects, 1080p at 30 FPS is a good starting point. Choose a suitable bitrate, check the aspect ratio, and review the exported file before sharing it, and see How to Use Keyframes in After Motion Z to animate elements cleanly.",
+          "The best export settings for After Motion Z depend on your footage and where you plan to share the video. For most everyday projects, 1080p at 30 FPS is a good starting point. Choose a suitable bitrate, check the aspect ratio, and review the exported file before sharing it.",
         ],
       },
     ],
@@ -816,7 +816,7 @@ export const guidesData = [
           "Available effects can add detail to a basic movement. A small amount of blur or rotation may support a fast transition, while a simple fade can work without additional effects.",
           "Check the result after each adjustment. Avoid stacking several effects when one movement already communicates the scene change clearly.",
           "7. Review the Complete Scene Change",
-          "Play the section from the last moments of the first clip through the appearance of the next one. Pay attention to sudden jumps, unwanted gaps, and changes in movement direction. Adjust the timing or animation values where needed.",
+          "Play the section from the last moments of the first clip through the appearance of the next one. Pay attention to sudden jumps, unwanted gaps, and changes in movement direction. Adjust the timing or animation values where needed (and see How to Fix Export Failed Error in After Motion Z if you run into saving issues).",
           "The transition should connect both scenes without taking attention away from the main video.",
         ],
       },
@@ -852,7 +852,7 @@ export const guidesData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Creating smooth transitions in After Motion Z starts with choosing how two clips should connect. Use suitable movements, control their timing with keyframes, and keep both scenes visually aligned. Preview the complete change and remove effects that distract from the video, and check How to Fix Export Failed Error in After Motion Z if you run into saving issues.",
+          "Creating smooth transitions in After Motion Z starts with choosing how two clips should connect. Use suitable movements, control their timing with keyframes, and keep both scenes visually aligned. Preview the complete change and remove effects that distract from the video.",
         ],
       },
     ],
