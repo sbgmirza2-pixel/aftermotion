@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Download, BookOpen, ShieldCheck, Smartphone, HardDrive } from "lucide-react";
+import { Download, BookOpen, ShieldCheck, Sparkles, Layers } from "lucide-react";
 import ShareButton from "./ShareButton";
 
 const primarySpecs = [
@@ -66,21 +66,21 @@ export default function Hero() {
               />
             </div>
 
-            {/* Minimal Metadata Strip */}
-            <div className="mt-8 pt-6 border-t border-gray-200 flex flex-wrap items-center gap-6 text-xs text-[#4B5563]">
-              <div className="flex items-center gap-1.5">
-                <ShieldCheck className="w-4 h-4 text-[#057A55]" />
-                <span>Verified Safe APK</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <Smartphone className="w-4 h-4 text-[#057A55]" />
-                <span>Android 5.0+</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <HardDrive className="w-4 h-4 text-[#057A55]" />
-                <span>309.97 MB</span>
-              </div>
-            </div>
+           {/* Minimal Features Strip */}
+<div className="mt-8 pt-6 border-t border-gray-200 flex flex-wrap items-center gap-6 text-xs text-[#4B5563]">
+  <div className="flex items-center gap-1.5">
+    <ShieldCheck className="w-4 h-4 text-[#057A55]" />
+    <span>Verified Safe APK</span>
+  </div>
+  <div className="flex items-center gap-1.5">
+    <Sparkles className="w-4 h-4 text-[#057A55]" />
+    <span>Keyframe &amp; Effects</span>
+  </div>
+  <div className="flex items-center gap-1.5">
+    <Layers className="w-4 h-4 text-[#057A55]" />
+    <span>Multi-Layer Editing</span>
+  </div>
+</div>
           </div>
 
           {/* Right Architectural Bento App Info Card */}
