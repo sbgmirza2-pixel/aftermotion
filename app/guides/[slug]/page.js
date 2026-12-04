@@ -112,7 +112,9 @@ function classifyParagraph(para) {
   if (para.startsWith("• ")) {
     const content = para.slice(2).trim();
     const colonIdx = content.indexOf(":");
-    if (colonIdx > 0 && colonIdx < 55) {
+    const isRatioStart = /^\d+:\d+/.test(content);
+
+    if (!isRatioStart && colonIdx > 0 && colonIdx < 55) {
       return {
         type: "bullet",
         label: content.slice(0, colonIdx + 1),
@@ -127,7 +129,9 @@ function classifyParagraph(para) {
   }
 
   const colonIdx = para.indexOf(":");
-  if (colonIdx > 0 && colonIdx < 48 && !para.endsWith(":")) {
+  const isRatioStart = /^\d+:\d+/.test(para);
+
+  if (!isRatioStart && colonIdx > 0 && colonIdx < 48 && !para.endsWith(":")) {
     return {
       type: "bullet",
       label: para.slice(0, colonIdx + 1),

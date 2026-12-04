@@ -105,7 +105,7 @@ export default function DownloadPage() {
       <main className="flex-grow">
         {/* Top Breadcrumb Bar */}
         <div className="bg-white border-b border-gray-200 py-4">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <Link
               href="/"
               className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#042419] hover:text-[#057A55] transition"
@@ -117,70 +117,62 @@ export default function DownloadPage() {
         </div>
 
         {/* Main Download Section */}
-        <section className="bg-white text-[#111827] py-12 lg:py-16 border-b border-gray-200">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-              {/* Left Editorial Heading, Square Moving-Light Timer, Action & Alternate Links */}
-              <div className="lg:col-span-5 space-y-6">
-                <div className="border-l-4 border-[#057A55] pl-4">
-                  <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#042419] leading-tight">
-                    Download
-                  </h1>
-                  <p className="mt-3 text-[#374151] text-base leading-relaxed">
-                    Your After Motion Z download will be ready shortly. Wait for
-                    the timer to finish, then download and install the file on
-                    your device.
-                  </p>
+        <section className="bg-white text-[#111827] py-12 lg:py-16">
+          <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
+            {/* Top Block: Heading, Timer + Download Links */}
+            <div className="space-y-8">
+              <div className="border-l-4 border-[#057A55] pl-4 max-w-2xl">
+                <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#042419] leading-tight">
+                  Download
+                </h1>
+                <p className="mt-3 text-[#374151] text-base leading-relaxed">
+                  Your After Motion Z download will be ready shortly. Wait for
+                  the timer to finish, then download and install the file on
+                  your device.
+                </p>
+              </div>
+
+              {/* Square Timer + Status / Main Download Button */}
+              <div className="flex flex-col sm:flex-row sm:items-center gap-6 py-2 max-w-2xl">
+                <div className="relative w-28 h-28 bg-[#042419] border border-[#057A55]/40 rounded-none flex flex-col items-center justify-center overflow-visible select-none shrink-0">
+                  <span
+                    className="pointer-events-none absolute w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 bg-[#00F090]"
+                    style={{
+                      left: lightLeft,
+                      top: lightTop,
+                      boxShadow:
+                        "0 0 12px 3px rgba(0, 240, 144, 0.95), 0 0 24px 6px rgba(5, 122, 85, 0.6)",
+                    }}
+                  />
+
+                  <span className="text-2xl font-extrabold font-mono text-white tabular-nums leading-none">
+                    {secondsLeft}s
+                  </span>
+                  <span className="mt-1.5 text-[10px] font-bold uppercase tracking-widest text-[#00F090]">
+                    {isReady ? "Ready" : "Timer"}
+                  </span>
                 </div>
 
-                {/* Square Timer with Moving Neon Light */}
-                <div className="flex items-center justify-between gap-6 py-2">
-                  <div className="relative w-28 h-28 bg-[#042419] border border-[#057A55]/40 rounded-none flex flex-col items-center justify-center overflow-visible select-none">
-                    {/* Moving Light Orb */}
-                    <span
-                      className="pointer-events-none absolute w-3.5 h-3.5 -translate-x-1/2 -translate-y-1/2 bg-[#00F090]"
-                      style={{
-                        left: lightLeft,
-                        top: lightTop,
-                        boxShadow:
-                          "0 0 12px 3px rgba(0, 240, 144, 0.95), 0 0 24px 6px rgba(5, 122, 85, 0.6)",
-                      }}
-                    />
-
-                    <span className="text-2xl font-extrabold font-mono text-white tabular-nums leading-none">
-                      {secondsLeft}s
-                    </span>
-                    <span className="mt-1.5 text-[10px] font-bold uppercase tracking-widest text-[#00F090]">
-                      {isReady ? "Ready" : "Timer"}
-                    </span>
-                  </div>
-
-                  <div className="flex-1">
-                    {isReady ? (
-                      <a
-                        href="#installation-steps"
-                        className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3 rounded-none transition"
-                      >
-                        <Download className="w-4 h-4 text-[#00F090]" />
-                        <span>Download After Motion Z APK v5.0.273.1028427</span>
-                      </a>
-                    ) : (
-                      <button
-                        type="button"
-                        disabled
-                        className="w-full inline-flex items-center justify-center gap-2 bg-[#F8FAFC] text-[#4B5563] border border-gray-300 text-sm font-semibold px-5 py-3 rounded-none cursor-not-allowed tabular-nums"
-                      >
-                        <span>
-                          Download After Motion Z APK v5.0.273.1028427 in{" "}
-                          {secondsLeft}s
-                        </span>
-                      </button>
-                    )}
-                  </div>
+                <div className="flex-1">
+                  {isReady ? (
+                    <a
+                      href="#installation-steps"
+                      className="w-full inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#042419] text-white text-sm font-semibold px-5 py-3.5 rounded-none transition"
+                    >
+                      <Download className="w-4 h-4 text-[#00F090]" />
+                      <span>Download After Motion Z APK v5.0.273.1028427</span>
+                    </a>
+                  ) : (
+                    <p className="text-sm font-medium text-[#4B5563] tabular-nums">
+                      Preparing download links in {secondsLeft}s...
+                    </p>
+                  )}
                 </div>
+              </div>
 
-                {/* Alternate Download Link Buttons */}
-                <div className="pt-4 border-t border-gray-200 flex flex-col gap-3">
+              {/* Alternate Download Link Buttons (Shown after timer finishes) */}
+              {isReady && (
+                <div className="pt-6 border-t border-gray-200 max-w-2xl flex flex-col gap-3">
                   {alternateDownloadLinks.map((label) => (
                     <a
                       key={label}
@@ -192,28 +184,28 @@ export default function DownloadPage() {
                     </a>
                   ))}
                 </div>
-              </div>
+              )}
+            </div>
 
-              {/* Right Installation Steps */}
-              <div id="installation-steps" className="lg:col-span-7">
-                <h2 className="text-2xl font-extrabold tracking-tight text-[#042419] mb-5 pb-3 border-b border-gray-200">
-                  Installation <span className="text-[#057A55]">Steps</span>
-                </h2>
+            {/* Bottom Block: Installation Steps */}
+            <div id="installation-steps" className="pt-4 border-t border-gray-200">
+              <h2 className="text-2xl font-extrabold tracking-tight text-[#042419] mb-5 pb-3 border-b border-gray-200">
+                Installation <span className="text-[#057A55]">Steps</span>
+              </h2>
 
-                <ol className="divide-y divide-gray-200 border-b border-gray-200">
-                  {installationSteps.map((step) => (
-                    <li
-                      key={step.number}
-                      className="py-4 flex items-start gap-4 text-sm sm:text-base text-[#374151] leading-relaxed"
-                    >
-                      <span className="text-sm font-extrabold text-[#057A55] shrink-0 pt-0.5">
-                        {step.number}
-                      </span>
-                      <span>{step.text}</span>
-                    </li>
-                  ))}
-                </ol>
-              </div>
+              <ol className="divide-y divide-gray-200 border-b border-gray-200">
+                {installationSteps.map((step) => (
+                  <li
+                    key={step.number}
+                    className="py-4 flex items-start gap-4 text-sm sm:text-base text-[#374151] leading-relaxed"
+                  >
+                    <span className="text-sm font-extrabold text-[#057A55] shrink-0 pt-0.5">
+                      {step.number}
+                    </span>
+                    <span>{step.text}</span>
+                  </li>
+                ))}
+              </ol>
             </div>
           </div>
         </section>

@@ -49,7 +49,7 @@ export default function Hero() {
                 className="inline-flex items-center justify-center gap-2 bg-[#057A55] hover:bg-[#046C4E] text-white text-sm font-semibold px-5 py-2.5 rounded-none transition"
               >
                 <Download className="w-4 h-4 text-[#00F090]" />
-                Download APK
+                Download Now
               </a>
 
               <Link

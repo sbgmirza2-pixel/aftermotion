@@ -147,7 +147,7 @@ export const blogsData = [
       {
         heading: "Learn How Keyframe Animation Works",
         paragraphs: [
-          "Keyframes control how different elements move in your video. Try adding movement to simple objects, such as text or images. Set the starting position, then choose where the element should end up. You can also change its size or rotation. Preview the animation and adjust its timing until the movement looks right. Once you understand the basics, combine different movements to create more detailed animations.",
+          "Keyframes control how different elements move in your video. Try adding movement to simple objects, such as text or images. Set the starting position, then choose where the element should end up. You can also change its size or rotation. Preview the animation and adjust its timing until the movement looks right. Once you understand the basics, combine different movements to create more detailed animations, or explore extra workflow ideas in Best Ways to Use After Motion Z for Video Editing.",
         ],
       },
       {
@@ -159,7 +159,7 @@ export const blogsData = [
       {
         heading: "Conclusion",
         paragraphs: [
-          "Learning After Motion Z takes a little practice, so start with the basic editing tools and get familiar with each feature. Try simple edits, add animations, and use the preview option to check your work. As you gain experience, explore more advanced tools, as shared in Best Ways to Use After Motion Z for Video Editing, and find an editing style that works best for your videos.",
+          "Learning After Motion Z takes a little practice, so start with the basic editing tools and get familiar with each feature. Try simple edits, add animations, and use the preview option to check your work. As you gain experience, explore more advanced tools and find an editing style that works best for your videos.",
         ],
       },
     ],
@@ -167,5 +167,5 @@ export const blogsData = [
 ];
 
 export function getBlogBySlug(slug) {
-  return blogsData.find((post) => post.slug === slug);}
-  
+  return blogsData.find((post) => post.slug === slug);
+}
